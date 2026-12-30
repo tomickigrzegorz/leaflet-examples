@@ -14,15 +14,15 @@ const config = {
 const map = L.map("map", config);
 
 // Used to load and display tile layers on the map
-L.TileLayer.Loremflickr = L.TileLayer.extend({
+L.TileLayer.Picsum = L.TileLayer.extend({
   getTileUrl: (coords) => {
     const i = Math.ceil(Math.random() * 40);
-    return `https://loremflickr.com/250/250?lock=${i}`;
+    return `https://picsum.photos/seed/${i}/250/250`;
   },
   getAttribution: () =>
-    "<a target='_blank' href='https://babakfakhamzadeh.com/project/loremflickr-com/'>loremflickr</a>",
+    "<a target='_blank' href='https://picsum.photos/'>Lorem Picsum</a>",
 });
 
-L.tileLayer.loremflickr = () => new L.TileLayer.Loremflickr();
+L.tileLayer.picsum = () => new L.TileLayer.Picsum();
 // add to map
-L.tileLayer.loremflickr().addTo(map);
+L.tileLayer.picsum().addTo(map);

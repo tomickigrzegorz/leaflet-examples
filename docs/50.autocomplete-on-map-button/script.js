@@ -95,7 +95,7 @@ map.on("click", () => {
     .querySelector(".leaflet-autocomplete")
     .classList.remove("active-autocomplete");
 
-  clickOnClearButton();
+  autocomplete.destroy();
 });
 
 // autocomplete section
