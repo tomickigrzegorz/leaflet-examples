@@ -14,6 +14,7 @@ Here is a working live demo : https://tomickigrzegorz.github.io/leaflet-examples
 
 > Work in progress :smiley: Suggestions welcome :bulb:.
 
+83 [share-and-restore-map-view](https://tomickigrzegorz.github.io/leaflet-examples/#83.share-and-restore-map-view)<br>
 82 [map-rotation](https://tomickigrzegorz.github.io/leaflet-examples/#82.map-rotation)  
 81 [marker-tracking-with-direction-indicator](https://tomickigrzegorz.github.io/leaflet-examples/#81.marker-tracking-with-direction-indicator)  
 80 [many-markers-with-web-worker-1000000](https://tomickigrzegorz.github.io/leaflet-examples/#80.many-markers-with-web-worker-1000000)  
