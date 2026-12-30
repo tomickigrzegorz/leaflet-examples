@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Share and restore a map view</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.2/dist/leaflet.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://unpkg.com/leaflet@1.9.2/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/map-track-pos@1.3.0/map-track-pos.js"></script>
+  </head>
+  <body>
+    <div id="map" aria-label="Interactive map"></div>
+    <footer>
+      <fieldset>
+        <legend>Share view as</legend>
+        <label>
+          <input type="radio" name="mode" value="center-zoom" checked />
+          <span>Center + zoom</span>
+        </label>
+        <label>
+          <input type="radio" name="mode" value="bounds" />
+          <span>Bounds</span>
+        </label>
+      </fieldset>
+      <div class="preview">
+        <strong id="hint"></strong>
+        <a id="hash" target="_blank" rel="noopener" title="Open this view in a new tab"></a>
+      </div>
+      <button type="button" id="copy" aria-live="polite">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24">
+          <rect x="8" y="8" width="12" height="13" rx="2" />
+          <path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1" />
+        </svg>
+        <span>Copy link</span>
+      </button>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

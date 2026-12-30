@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr);
+  color: #1b3434;
+  font: 1rem / 1.4 system-ui, sans-serif;
+}
+
+footer {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1rem 1.25rem;
+  border-top: 1px solid #d4dfde;
+}
+
+fieldset {
+  display: flex;
+  margin: 0;
+  padding: 0.2rem;
+  border: 0;
+  border-radius: 0.6rem;
+  background: #e9f0ee;
+}
+
+legend,
+input {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  clip-path: inset(50%);
+}
+
+label span,
+#copy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.5rem;
+  padding: 0 0.9rem;
+  font: 600 0.9rem system-ui, sans-serif;
+  cursor: pointer;
+  border-radius: 0.45rem;
+  white-space: nowrap;
+}
+
+label:hover {
+  color: #007565;
+}
+
+input:checked + span {
+  background: #fff;
+  color: #006456;
+  box-shadow: 0 1px 4px #12342f30;
+}
+
+input:focus-visible + span {
+  outline: 2px solid #176bbc;
+}
+
+strong {
+  display: block;
+  font-size: 0.875rem;
+  margin-bottom: 0.2rem;
+}
+
+#hash {
+  display: block;
+  overflow-wrap: anywhere;
+  color: #466565;
+  font: 0.8125rem / 1.35 monospace;
+  text-decoration: none;
+}
+
+#hash:hover {
+  text-decoration: underline;
+}
+
+#copy {
+  gap: 0.5rem;
+  min-width: 8rem;
+  min-height: 2.75rem;
+  border: 0;
+  color: white;
+  background: #006b5c;
+}
+
+#copy:hover {
+  background: #005145;
+}
+
+#copy svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+
+/* Reserve room for both corners so switching modes keeps the map still. */
+@media (max-width: 68rem) {
+  #hash {
+    min-height: 2.7em;
+  }
+}
+
+@media (max-width: 48rem) {
+  footer {
+    grid-template-columns: 1fr auto;
+    padding: 0.75rem;
+    gap: 0.65rem;
+  }
+
+  .preview {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+
+  label {
+    flex: 1;
+  }
+
+  label span,
+  #copy {
+    padding: 0 0.55rem;
+    font-size: 0.8125rem;
+  }
+
+  #copy {
+    min-width: 6.5rem;
+  }
+}
+
+@media (max-width: 23rem) {
+  #hash {
+    min-height: 4.05em;
+  }
+}
+
+@media (max-width: 21rem) {
+  footer {
+    grid-template-columns: 1fr;
+  }
+}

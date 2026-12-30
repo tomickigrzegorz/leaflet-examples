@@ -486,5 +486,12 @@
     "text": "map rotation",
     "info": "Map rotation based on the <a href='https://github.com/tomickigrzegorz/leaflet-rotation' target='_blank'>leaflet-rotation</a> plugin. Rotate the map with the right mouse button + drag, Shift + scroll wheel, two fingers (pinch-rotate) or the control in the bottom-right corner (it also resets the bearing back to north). The tiles, polylines and polygons rotate with the map, while the marker pins stay upright (only their position follows the rotation).<br><br><b>Note:</b> the pins intentionally do <b>not</b> use the <code>rotateWithView</code> option - on a pin-shaped icon it would tilt the whole pin so the tip stops pointing at its location. Enable <code>rotateWithView</code> only for direction-aware icons (arrows, vehicles, a heading cone).",
     "position": "--pos-right: 10px, --pos-top: 10px"
+  },
+  {
+    "link": "83.share-and-restore-map-view",
+    "text": "share and restore a map view",
+    "info": "Pan or zoom, then reload to restore the last view. Choose <b>Center + zoom</b> to keep the same scale or <b>Bounds</b> to fit the whole area on another screen. Use <b>Copy link</b> to share the standalone map. This example uses <a href='https://github.com/utilmind/map-track-pos' target='_blank' rel='noopener'>map-track-pos</a>.",
+    "style": true,
+    "position": "--pos-right: 10px, --pos-top: 10px"
   }
 ]
