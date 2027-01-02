@@ -10,6 +10,7 @@ body {
 
 body {
   display: grid;
+  background: #fff;
   grid-template-rows: minmax(0, 1fr) auto;
   grid-template-columns: minmax(0, 1fr);
   color: #1b3434;
@@ -79,15 +80,25 @@ strong {
 }
 
 #hash {
-  display: block;
+  display: flex;
+  width: fit-content;
+  gap: 0.35rem;
   overflow-wrap: anywhere;
-  color: #466565;
+  color: #006b5c;
   font: 0.8125rem / 1.35 monospace;
-  text-decoration: none;
+  text-underline-offset: 0.18em;
+  text-decoration-color: #84b8ae;
 }
 
 #hash:hover {
-  text-decoration: underline;
+  color: #005145;
+  text-decoration-color: currentColor;
+}
+
+#hash svg {
+  flex: none;
+  margin-top: 0.1em;
+  stroke-linejoin: round;
 }
 
 #copy {
@@ -103,6 +114,7 @@ strong {
   background: #005145;
 }
 
+#hash svg,
 #copy svg {
   fill: none;
   stroke: currentColor;
