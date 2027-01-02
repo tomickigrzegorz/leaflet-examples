@@ -8,6 +8,7 @@ const storageKey = "leaflet-examples.share-map-view";
 const map = L.map("map");
 const modes = document.querySelector("fieldset");
 const link = document.querySelector("#hash");
+const coordinates = link.querySelector("span");
 const hint = document.querySelector("#hint");
 const copy = document.querySelector("#copy");
 const statusText = copy.querySelector("span");
@@ -39,7 +40,7 @@ function updateLink(event) {
 
   // Inside the gallery, location belongs to the standalone example.
   link.href = location.href;
-  link.textContent = location.hash;
+  coordinates.textContent = location.hash;
   hint.textContent =
     mode === "bounds"
       ? "Fit the whole area on any screen"
